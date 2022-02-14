@@ -6,7 +6,7 @@ The following doc is for how things are done in deployed environments. Most comm
 
 ```
 docker-compose exec staging-api bash
-export DATABASE_CLEANER_ALLOW_PODUCTION=true
+export DATABASE_CLEANER_ALLOW_PRODUCTION=true
 export DATABASE_CLEANER_ALLOW_REMOTE_DATABASE_URL=true
 bundle exec rake db:seed
 ```
