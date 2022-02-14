@@ -1,0 +1,12 @@
+# Deployment stuff
+
+The following doc is for how things are done in deployed environments. Most commands will be assuming you are sshed into the digital ocean droplet. 
+
+## How to seed staging environment
+
+```
+docker-compose exec staging-api bash
+export DATABASE_CLEANER_ALLOW_P^CDUCTION=true
+export DATABASE_CLEANER_ALLOW_REMOTE_DATABASE_URL=true
+bundle exec rake db:seed
+```
