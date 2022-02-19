@@ -1,6 +1,6 @@
 # Deployment stuff
 
-The following doc is for how things are done in deployed environments. Most commands will be assuming you are sshed into the digital ocean droplet. 
+The following doc is for how things are done in deployed environments. Most commands will be assuming you are sshed into the digital ocean droplet at `/var/now-u`. 
 
 ## How to seed staging environment
 
